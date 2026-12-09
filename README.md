@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/gustavo-augusto-wustemberg-40a72421a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/gustavo-wustemberg"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:gustavowustemberg14@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
@@ -20,7 +20,7 @@ Desenvolvedor de software, com foco em **automação**, **back-end** e **front-e
 Já trabalhei com Node.js e TypeScript, Python e Java com Spring Boot, além de infraestrutura (servidores, Docker e CI/CD) e SEO técnico. Também desenvolvo apps Android com Kotlin e Jetpack Compose.
 
 - 📱 Meu projeto mais recente: o [**ListMatch**](https://github.com/GustavoWustemberg/ListMatch), um app Android de listas colaborativas de filmes e séries
-- 📫 Contato pelo [LinkedIn](https://www.linkedin.com/in/gustavo-augusto-wustemberg-40a72421a) ou por e-mail (links acima)
+- 📫 Contato pelo [LinkedIn](https://www.linkedin.com/in/gustavo-wustemberg) ou por e-mail (links acima)
 
 ---
 
