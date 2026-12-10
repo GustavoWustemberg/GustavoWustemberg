@@ -1,12 +1,6 @@
 <h1 align="center">Olá! Eu sou o Gustavo Wustemberg 👋</h1>
 
 <p align="center">
-  <a href="https://github.com/GustavoWustemberg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=238972&center=true&vCenter=true&width=700&lines=Desenvolvedor+de+software;Automa%C3%A7%C3%A3o%2C+back-end+e+front-end;Bem-vindo(a)+ao+meu+perfil!" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/gustavo-wustemberg"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:gustavowustemberg14@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
